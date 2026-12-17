@@ -4,3 +4,4 @@ The process to do this was actually very simple, this is because the guide was v
 <img width="1919" height="1013" alt="Captura de pantalla 2026-12-17 135554" src="https://github.com/user-attachments/assets/81754a56-689f-4811-b58e-15e2bedfc4e6" />
 <img width="923" height="631" alt="Captura de pantalla 2026-12-17 135539" src="https://github.com/user-attachments/assets/027ff220-3377-4327-8fb5-2955e611d605" />
 <img width="1329" height="741" alt="Captura de pantalla 2026-12-17 135546" src="https://github.com/user-attachments/assets/e3aea09b-9bc8-4119-a9a3-dc92a2ad3091" />
+<img width="1239" height="687" alt="image" src="https://github.com/user-attachments/assets/424ff9a7-1a12-4c65-bd6c-f4cdef7d56ef" />
